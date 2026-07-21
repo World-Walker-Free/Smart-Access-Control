@@ -97,9 +97,9 @@
 
 ### 引脚分配
 
-![image-20260721215956865](images/AXI-address2.png)
+![image-20260721215956865](images/AXI address2.png)
 
-![image-20260721220023334](images/image-20260721220023334.png)
+![AXI address1](images/AXI address1.png)
 
 | 信号 | 引脚 | 方向 | 说明 |
 |------|------|------|------|
@@ -138,7 +138,7 @@
 
 VGA 640×480@60Hz 文字显示 IP，通过 AXI-Lite 接口接收控制命令，在 VGA 上显示系统状态和用户名。
 
-![image-20260721220114719](C:\Users\akr\shudianshiyan\ARM4\images\screen1.png)![image-20260721220125919](C:\Users\akr\shudianshiyan\ARM4\images\screen2.png)![image-20260721220136404](C:\Users\akr\shudianshiyan\ARM4\images\screen3.png)
+![image-20260721220114719](images/screen1.png)![image-20260721220125919](images/screen2.png)![image-20260721220136404](images/screen3.png)
 
 ### 寄存器
 
@@ -206,7 +206,7 @@ Keil_LED/
 3. **蓝牙通信**: 识别结果发送到 FPGA
 4. **GUI 界面**: Tkinter 图形界面
 
-![image-20260721220404738](C:\Users\akr\shudianshiyan\ARM4\images\python1.png)
+![image-20260721220404738](images/python1.png)
 
 ### 依赖
 
@@ -331,7 +331,7 @@ ARM4/
 
 ## 硬件成果图
 
-![image-20260721220507587](C:\Users\akr\shudianshiyan\ARM4\images\result.png)
+![image-20260721220507587](images/result.png)
 
 
 
