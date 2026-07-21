@@ -1,0 +1,41 @@
+# Vivado 生成文件
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.jou
+*.log
+*.pb
+*.str
+*.backup.*
+*.Xil/
+*.vivado.*
+usage_statistics_webtalk.*
+
+# Keil MDK 生成文件
+Objects/
+Listings/
+*.dep
+*.d
+*.o
+*.axf
+*.map
+*.htm
+*.build_log.htm
+*.lnp
+*.uvguix.*
+*.uvoptx
+
+# MiMoCode 工作目录
+.mimocode/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*~
+*.swp
+*.swo

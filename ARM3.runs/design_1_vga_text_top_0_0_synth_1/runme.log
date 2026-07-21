@@ -1,0 +1,505 @@
+
+*** Running vivado
+    with args -log design_1_vga_text_top_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_vga_text_top_0_0.tcl
+
+
+****** Vivado v2019.2 (64-bit)
+  **** SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+  **** IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source design_1_vga_text_top_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/akr/shudianshiyan/ARM4/AT426-BU-98000-r0p1-00rel0/vivado/Arm_ipi_repository'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2019.2/data/ip'.
+Command: synth_design -top design_1_vga_text_top_0_0 -part xc7a100tcsg324-1 -mode out_of_context
+Starting synth_design
+WARNING: [IP_Flow 19-3571] IP 'design_1_vga_text_top_0_0' is restricted:
+* Module reference is stale and needs refreshing.
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 19896 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 802.672 ; gain = 234.383
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_vga_text_top_0_0' [c:/Users/akr/shudianshiyan/ARM4/ARM3.srcs/sources_1/bd/design_1/ip/design_1_vga_text_top_0_0/synth/design_1_vga_text_top_0_0.v:58]
+INFO: [Synth 8-6157] synthesizing module 'vga_text_top' [C:/Users/akr/shudianshiyan/ARM4/ARM3.srcs/sources_1/new/vga_text_top.v:2]
+	Parameter CX bound to: 249 - type: integer 
+	Parameter CY bound to: 232 - type: integer 
+	Parameter UX bound to: 260 - type: integer 
+	Parameter UY bound to: 380 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/akr/shudianshiyan/ARM4/ARM3.srcs/sources_1/new/vga_text_top.v:24]
+INFO: [Synth 8-6155] done synthesizing module 'vga_text_top' (1#1) [C:/Users/akr/shudianshiyan/ARM4/ARM3.srcs/sources_1/new/vga_text_top.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_vga_text_top_0_0' (2#1) [c:/Users/akr/shudianshiyan/ARM4/ARM3.srcs/sources_1/bd/design_1/ip/design_1_vga_text_top_0_0/synth/design_1_vga_text_top_0_0.v:58]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[31]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[30]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[29]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[28]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[27]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[26]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[25]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[24]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[23]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[22]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[21]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[20]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[19]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[18]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[17]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[16]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[15]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[14]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[13]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[12]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[11]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[10]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[9]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[8]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[7]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[6]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[5]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[4]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[1]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awaddr[0]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_awvalid
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[31]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[30]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[29]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[28]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[27]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[26]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[25]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[24]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[23]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[22]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[21]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[20]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[19]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[18]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[17]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[16]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[15]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[14]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[13]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[12]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[11]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[10]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[9]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[8]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[7]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[6]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[5]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[4]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[3]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_wdata[2]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_bready
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[31]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[30]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[29]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[28]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[27]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[26]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[25]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[24]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[23]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[22]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[21]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[20]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[19]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[18]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[17]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[16]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[15]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[14]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[13]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[12]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[11]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[10]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[9]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[8]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[7]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[6]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[5]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[4]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[1]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_araddr[0]
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_arvalid
+WARNING: [Synth 8-3331] design vga_text_top has unconnected port s_axi_rready
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 878.641 ; gain = 310.352
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 878.641 ; gain = 310.352
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 878.641 ; gain = 310.352
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 878.641 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 964.668 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.034 . Memory (MB): peak = 966.656 ; gain = 1.988
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 966.656 ; gain = 398.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 966.656 ; gain = 398.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 966.656 ; gain = 398.367
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5544] ROM "u_sel" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "u_sel" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "u_sel" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "u_sel" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "u_sel" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "u_sel" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "outr" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "c_sel" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "c_sel" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "c_sel" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "c_sel" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "outg" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "outb" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 966.656 ; gain = 398.367
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 2     
+	   2 Input      8 Bit       Adders := 2     
+	   2 Input      4 Bit       Adders := 6     
+	   2 Input      3 Bit       Adders := 2     
++---Registers : 
+	               10 Bit    Registers := 2     
+	                4 Bit    Registers := 3     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      5 Bit        Muxes := 3     
+	   4 Input      5 Bit        Muxes := 2     
+	   7 Input      5 Bit        Muxes := 1     
+	   5 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 3     
+	   4 Input      4 Bit        Muxes := 5     
+	   8 Input      4 Bit        Muxes := 2     
+	   9 Input      4 Bit        Muxes := 1     
+	   5 Input      3 Bit        Muxes := 2     
+	   7 Input      3 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module vga_text_top 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 2     
+	   2 Input      8 Bit       Adders := 2     
+	   2 Input      4 Bit       Adders := 6     
+	   2 Input      3 Bit       Adders := 2     
++---Registers : 
+	               10 Bit    Registers := 2     
+	                4 Bit    Registers := 3     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      5 Bit        Muxes := 3     
+	   4 Input      5 Bit        Muxes := 2     
+	   7 Input      5 Bit        Muxes := 1     
+	   5 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 3     
+	   4 Input      4 Bit        Muxes := 5     
+	   8 Input      4 Bit        Muxes := 2     
+	   9 Input      4 Bit        Muxes := 1     
+	   5 Input      3 Bit        Muxes := 2     
+	   7 Input      3 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_awready driven by constant 1
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_wready driven by constant 1
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_bresp[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_bresp[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_bvalid driven by constant 1
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_arready driven by constant 1
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[31] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[30] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[29] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[28] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[27] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[26] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[25] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[24] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[23] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[22] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[21] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[20] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[19] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[18] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[17] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[16] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[15] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[14] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[13] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[12] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[11] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[10] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[9] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[8] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[7] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[6] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[5] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[4] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[3] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rdata[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rresp[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rresp[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vga_text_top_0_0 has port s_axi_rvalid driven by constant 1
+WARNING: [Synth 8-3331] design design_1_vga_text_top_0_0 has unconnected port s_axi_awaddr[31]
+WARNING: [Synth 8-3331] design design_1_vga_text_top_0_0 has unconnected port s_axi_awaddr[30]
+WARNING: [Synth 8-3331] design design_1_vga_text_top_0_0 has unconnected port s_axi_awaddr[29]
+WARNING: [Synth 8-3331] design design_1_vga_text_top_0_0 has unconnected port s_axi_awaddr[28]
+WARNING: [Synth 8-3331] design design_1_vga_text_top_0_0 has unconnected port s_axi_awaddr[27]
+WARNING: [Synth 8-3331] design design_1_vga_text_top_0_0 has unconnected port s_axi_awaddr[26]
+INFO: [Common 17-14] Message 'Synth 8-3331' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3886] merging instance 'inst/outb_reg[0]' (FDR) to 'inst/outb_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst/outb_reg[1]' (FDR) to 'inst/outb_reg[3]'
+INFO: [Synth 8-3886] merging instance 'inst/outg_reg[0]' (FDR) to 'inst/outr_reg[0]'
+INFO: [Synth 8-3886] merging instance 'inst/outr_reg[0]' (FDR) to 'inst/outr_reg[2]'
+INFO: [Synth 8-3886] merging instance 'inst/outr_reg[1]' (FDR) to 'inst/outr_reg[3]'
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 966.656 ; gain = 398.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM:
++--------------------------+----------------+---------------+----------------+
+|Module Name               | RTL Object     | Depth x Width | Implemented As | 
++--------------------------+----------------+---------------+----------------+
+|vga_text_top              | font_byte      | 256x5         | LUT            | 
+|design_1_vga_text_top_0_0 | inst/font_byte | 256x5         | LUT            | 
++--------------------------+----------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 966.656 ; gain = 398.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 966.656 ; gain = 398.367
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 966.656 ; gain = 398.367
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 980.898 ; gain = 412.609
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 980.898 ; gain = 412.609
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 980.898 ; gain = 412.609
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 980.898 ; gain = 412.609
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 980.898 ; gain = 412.609
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 980.898 ; gain = 412.609
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |LUT1  |     3|
+|2     |LUT2  |    15|
+|3     |LUT3  |    12|
+|4     |LUT4  |    17|
+|5     |LUT5  |    44|
+|6     |LUT6  |    84|
+|7     |MUXF7 |     4|
+|8     |FDRE  |    32|
++------+------+------+
+
+Report Instance Areas: 
++------+---------+-------------+------+
+|      |Instance |Module       |Cells |
++------+---------+-------------+------+
+|1     |top      |             |   211|
+|2     |  inst   |vga_text_top |   211|
++------+---------+-------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 980.898 ; gain = 412.609
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 94 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:14 . Memory (MB): peak = 980.898 ; gain = 324.594
+Synthesis Optimization Complete : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 980.898 ; gain = 412.609
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 980.898 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 4 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 980.898 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+77 Infos, 102 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 980.898 ; gain = 680.520
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 980.898 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/akr/shudianshiyan/ARM4/ARM3.runs/design_1_vga_text_top_0_0_synth_1/design_1_vga_text_top_0_0.dcp' has been generated.
+WARNING: [Common 17-576] 'use_project_ipc' is deprecated. This option is deprecated and no longer used.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 980.898 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/akr/shudianshiyan/ARM4/ARM3.runs/design_1_vga_text_top_0_0_synth_1/design_1_vga_text_top_0_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_vga_text_top_0_0_utilization_synth.rpt -pb design_1_vga_text_top_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Jul  9 10:46:11 2026...
